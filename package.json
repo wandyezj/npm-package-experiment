@@ -1,5 +1,5 @@
 {
-    "name": "package",
+    "name": "@wandyezj/package-experiment",
     "version": "0.0.0",
     "description": "Simple Package Template",
     "private": true,
